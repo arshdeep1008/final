@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Java Practice Question Bank</title>
+<meta name="description" content="55 Java coding questions with an instant in-browser compiler, tests, hints, mock exams and revision tools.">
+<script>
+  // apply the saved theme before first paint (no flash)
+  try { var t = JSON.parse(localStorage.getItem('jpb.v1') || '{}').theme;
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="Java Practice Bank home"><span class="brand-mark">J</span><span class="brand-name">Java Practice Bank</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/" data-nav="home">Practice</a>
+    <a href="#/exam" data-nav="exam">Mock exam</a>
+    <a href="#/revise" data-nav="revise">Revise</a>
+  </nav>
+  <div class="top-right">
+    <span class="engine" id="engine" role="status" aria-live="polite"><i></i><span>Java engine</span></span>
+    <span class="prog" id="topProg" title="Questions solved"></span>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">This site needs JavaScript to run Java in your browser.</p></noscript>
+<script src="assets/questions.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/runner.js"></script>
+<script src="assets/editor.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
